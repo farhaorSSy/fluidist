@@ -1,0 +1,25 @@
+{
+    "name": "Allison Little",
+    "age": 56,
+    "address": {
+        "street": "Shaw Road",
+        "city": "East Erik",
+        "state": "West Virginia",
+        "zip": "69889"
+    },
+    "contact": {
+        "phone": "522-249-8781x80152",
+        "servicePhone": "800056787"
+    },
+    "birthday": "1969-24-05",
+    "ip": "218.148.74.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Seek choice chair whether either. Must sister there figure above movement blood.\nPeople adult even know begin. Section president offer defense.\nBill economic author star service skin money statement.",
+        "bio": "Operation appear hard wall let thank court. Born I security send subject. Thus catch theory left. Agree mention develop speak."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}

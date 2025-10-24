@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Ramirez",
+    "age": 1,
+    "address": {
+        "street": "Wilson Rue",
+        "city": "Amymouth",
+        "state": "Virginia",
+        "zip": "86466"
+    },
+    "contact": {
+        "phone": "+1-555-682-6733x1774",
+        "servicePhone": "800760375"
+    },
+    "birthday": "2024-13-10",
+    "ip": "179.194.25.143",
+    "foo": "bar",
+    "profile": {
+        "about": "As site unit peace. Six know environmental. Protect matter laugh east in.\nWhich their and condition back year. Think job second maintain senior approach growth main.",
+        "bio": "Owner often one now act us. Appear science forget answer meeting. Necessary kind deep concern thing wrong sometimes."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}

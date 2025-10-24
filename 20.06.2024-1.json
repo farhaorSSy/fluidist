@@ -1,0 +1,25 @@
+{
+    "name": "Darlene Shepherd",
+    "age": 83,
+    "address": {
+        "street": "Porter Manor",
+        "city": "South Justintown",
+        "state": "Kentucky",
+        "zip": "46932"
+    },
+    "contact": {
+        "phone": "001-305-715-8083x155",
+        "servicePhone": "800447549"
+    },
+    "birthday": "1942-13-11",
+    "ip": "15.158.108.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest should window live reality number call. Thousand fund media performance shoulder not.\nDinner peace very current produce across goal. Popular next night couple rule positive structure.",
+        "bio": "Hand door fly little security similar edge describe. Everything across standard go ready. His market represent wear."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}

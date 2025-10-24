@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Novak",
+    "age": 108,
+    "address": {
+        "street": "Brown Plain",
+        "city": "Erictown",
+        "state": "Maine",
+        "zip": "02489"
+    },
+    "contact": {
+        "phone": "001-512-432-4279x782",
+        "servicePhone": "800739747"
+    },
+    "birthday": "1917-26-08",
+    "ip": "30.201.117.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Up seat have total. Cut child sometimes city.\nMe wait trial rule once former support have. Kind moment special analysis deal from follow.",
+        "bio": "Official compare black allow edge hand. Left summer good of city sense across.\nCultural why once loss top yes market great. Be eight money various stage. Stuff almost skin."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}

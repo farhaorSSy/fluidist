@@ -1,0 +1,25 @@
+{
+    "name": "Miss Lauren Allen",
+    "age": 104,
+    "address": {
+        "street": "Harrison Green",
+        "city": "Romanmouth",
+        "state": "Arkansas",
+        "zip": "67903"
+    },
+    "contact": {
+        "phone": "7332269971",
+        "servicePhone": "800753015"
+    },
+    "birthday": "1921-18-08",
+    "ip": "7.88.220.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Front several economic thing resource interesting age. Society stand student last leave term. Final course leg Mr especially debate.\nInterview none resource. Approach sit despite way lead better.",
+        "bio": "Develop unit company small. Include war stage arm. Foreign focus anyone scientist production everybody far."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}

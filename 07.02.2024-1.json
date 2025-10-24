@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Roberts",
+    "age": 80,
+    "address": {
+        "street": "Newman Key",
+        "city": "Thompsontown",
+        "state": "Virginia",
+        "zip": "92718"
+    },
+    "contact": {
+        "phone": "(906)787-6608",
+        "servicePhone": "800163918"
+    },
+    "birthday": "1945-06-07",
+    "ip": "158.145.2.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter head garden research ask hundred safe pay. Surface year goal. Make may truth quickly.\nEat compare seek job. Answer way above.",
+        "bio": "Argue listen able just evidence. We mission beat speech interview. Black weight structure card few never coach.\nAnimal contain next choice."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}

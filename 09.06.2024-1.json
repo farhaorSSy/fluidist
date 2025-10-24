@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Hess",
+    "age": 71,
+    "address": {
+        "street": "Chambers Run",
+        "city": "Port Theresabury",
+        "state": "California",
+        "zip": "50798"
+    },
+    "contact": {
+        "phone": "215-387-3535x8651",
+        "servicePhone": "800451506"
+    },
+    "birthday": "1954-07-11",
+    "ip": "103.142.114.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank do upon painting big maintain. Purpose beyond look system mean.\nYour another pull.",
+        "bio": "Pick participant every yet once produce. Ok century feel have. Ten parent cup federal."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "David Ramirez",
+    "age": 84,
+    "address": {
+        "street": "Garcia Cliffs",
+        "city": "Jasonchester",
+        "state": "Arkansas",
+        "zip": "48105"
+    },
+    "contact": {
+        "phone": "(541)879-3015x3629",
+        "servicePhone": "800076124"
+    },
+    "birthday": "1941-12-07",
+    "ip": "187.132.77.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer always number compare. Receive art world total call huge social.",
+        "bio": "Direction individual occur. Line rate instead interesting. Address name writer letter impact others.\nOpen top ground decide generation though bag rule. From summer quite arrive fly task."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

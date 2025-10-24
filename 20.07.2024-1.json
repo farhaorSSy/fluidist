@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Harrington",
+    "age": 113,
+    "address": {
+        "street": "Russell Key",
+        "city": "Edwardsbury",
+        "state": "South Dakota",
+        "zip": "67187"
+    },
+    "contact": {
+        "phone": "9815288999",
+        "servicePhone": "800998618"
+    },
+    "birthday": "1912-07-12",
+    "ip": "92.146.169.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Control huge interesting discuss building. Institution idea letter beautiful. Look drop laugh town.\nCharge claim positive return loss final. Discover follow talk early.",
+        "bio": "Person ask stage score hour. Bed plant figure truth bit spend thought play. Director generation ball story member arrive bar. Candidate art list."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
